@@ -1,0 +1,6 @@
+option,memory_gb,compute_sevenths,usd_per_hour,interruptible_usd_per_hour,read_utc,source
+B300 288GB full card Marketplace,288,7,7.70,5.18,2026-12-24T00:01Z,https://everxcloud.ai/pricing.json
+B300 288GB full card Premium,288,7,9.11,,2026-12-24T00:01Z,https://everxcloud.ai/pricing.json
+B300 MIG 3g.135gb slice,135,3,4.62,3.10,2026-12-24T00:01Z,https://everxcloud.ai/pricing.json
+B300 MIG 2g.67gb slice,67,2,2.70,1.81,2026-12-24T00:01Z,https://everxcloud.ai/pricing.json
+B300 MIG 1g.34gb slice,34,1,1.75,1.17,2026-12-24T00:01Z,https://everxcloud.ai/pricing.json
