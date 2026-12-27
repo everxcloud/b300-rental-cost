@@ -4,6 +4,8 @@
 
 Prices in `prices.csv` were read from [EverXCloud's public price feed](https://everxcloud.ai/pricing.json?utm_source=github&utm_medium=parasite&utm_campaign=ps-b300-prix-heure) on 24 December 2026 at 00:01 UTC. They move with stock, so re-read them before you budget (the script reads the CSV, edit it in one minute).
 
+Price right now: [B300 price per hour, live](https://everxcloud.ai/en/guides/b300-price-per-hour?utm_source=github&utm_medium=social&utm_campaign=b300_2612)
+
 ## The short answer
 
 | How you rent it | Memory | Compute | USD per hour | Interruptible | USD per month, 24/7 (730 h) |
