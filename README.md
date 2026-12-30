@@ -2,6 +2,8 @@
 
 **What a job on an NVIDIA B300 288GB costs before you rent it, and which of the six ways to rent one costs least for that job.** One Python file, one dated CSV, no dependencies.
 
+> **Update 2026-12-30 (price feed read 13:38 UTC).** Marketplace and MIG slice prices below are unchanged, but Marketplace stock is out right now. Premium moved: **19.79 USD per hour** for 1 card (12.55 for an 8-card node in US Central, 19.63 in Europe and US West), and a Premium interruptible rate now exists at **8.21 USD per hour**. The Premium row in the 24 December table (9.11) is out of date. Live prices and stock: [B300 288GB page](https://everxcloud.ai/en/gpu/b300-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-b300-prix-heure).
+
 Prices in `prices.csv` were read from [EverXCloud's public price feed](https://everxcloud.ai/pricing.json?utm_source=github&utm_medium=parasite&utm_campaign=ps-b300-prix-heure) on 24 December 2026 at 00:01 UTC. They move with stock, so re-read them before you budget (the script reads the CSV, edit it in one minute).
 
 Price right now: [B300 price per hour, live](https://everxcloud.ai/en/guides/b300-price-per-hour?utm_source=github&utm_medium=social&utm_campaign=b300_2612)
@@ -60,7 +62,7 @@ The 1g and 2g slices are not listed: 34 GB and 67 GB are below the 120 GB the jo
 - **Hours on a slice** = full-card hours / (g / 7). A 3g slice has 3 of the 7 compute units, so a 40-hour job takes 93.3 hours. This assumes your job scales with compute, which is true for most batch work and false for small-batch inference (see below).
 - **Interruptible hours** = hours / (1 - lost). Lost work is the time between your last checkpoint and the interruption, plus restart time.
 - **Break-even** = 1 - interruptible price / on-demand price. On the full Marketplace card that is 1 - 5.18 / 7.70 = 32.7 %. If you checkpoint every 30 minutes and restarts take 5 minutes, you would need to be interrupted more than once an hour on average to lose a third of your work; checkpoint often and interruptible is the lowest line for batch jobs.
-- **Premium** is a separate tier (managed, no interruptible option). It costs 18 % more than the Marketplace full card today (9.11 vs 7.70).
+- **Premium** is a separate tier (managed, no interruptible option). On 24 December it cost 9.11 against 7.70 for the Marketplace full card; on 30 December it is 19.79 for one card (see the update at the top).
 
 ## When the compute model is wrong
 
