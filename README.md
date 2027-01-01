@@ -90,7 +90,7 @@ Prices are EverXCloud's public listed prices, read from the public JSON feed at 
 
 ## Where the prices come from
 
-The live list, with stock and region, is the [B300 288GB page on EverXCloud](https://everxcloud.ai/en/gpu/b300-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-b300-prix-heure). New accounts get $5 of free GPU credit after a card check (nothing is charged), which is about 2 hours and 50 minutes on a 34 GB slice: enough to measure `--gpu-hours` and `--mem-gb` on your own job before you trust any table, including this one.
+The live list, with stock and region, is the [B300 288GB page on EverXCloud](https://everxcloud.ai/en/gpu/b300-288gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-b300-prix-heure). New customers: top up $10, we add $5 of credit: $15 of GPU time, about 11 hours on an RTX PRO 6000 (96 GB).
 
 Questions or a wrong number: open an issue.
 
